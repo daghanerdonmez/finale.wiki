@@ -1,2 +1,6 @@
-- [ ] 
-- [ ] 
+- [ ] [Quantum Bridge Analytics I: A Tutorial on Formulating and Using QUBO Models](https://doi.org/10.48550/arXiv.1811.11538)
+- [ ] [Ising formulations of many NP problems](https://doi.org/10.48550/arXiv.1302.5843)
+- [ ] [A Quantum Approximate Optimization Algorithm](https://doi.org/10.48550/arXiv.1411.4028)
+- [ ] [A variational eigenvalue solver on a quantum processor](https://doi.org/10.48550/arXiv.1304.3061)
+- [ ] [Quantum Approximate Optimization Algorithm: Performance, Mechanism, and Implementation on Near-Term Devices](https://doi.org/10.48550/arXiv.1812.01041)
+- [ ] [Adiabatic Quantum Computing](https://doi.org/10.48550/arXiv.1611.04471)
