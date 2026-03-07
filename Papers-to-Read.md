@@ -5,6 +5,6 @@
 - [ ] [A variational eigenvalue solver on a quantum processor](https://doi.org/10.48550/arXiv.1304.3061)
 - [ ] [Quantum Approximate Optimization Algorithm: Performance, Mechanism, and Implementation on Near-Term Devices](https://doi.org/10.48550/arXiv.1812.01041)
 - [ ] [Adiabatic Quantum Computing](https://doi.org/10.48550/arXiv.1611.04471)
-- [ ] [Quantum Bridge Analytics II: Network Optimization and Combinatorial
+- [x] [Quantum Bridge Analytics II: Network Optimization and Combinatorial
 Chaining for Asset Exchange](https://arxiv.org/pdf/1911.03036)
 > Skimmed through the paper and look at the mathematical formulation. Seems useless for me, also written poorly imo.
