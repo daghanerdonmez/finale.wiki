@@ -10,3 +10,5 @@ Chaining for Asset Exchange](https://arxiv.org/pdf/1911.03036)
 > Skimmed through the paper and look at the mathematical formulation. Seems useless for me, also written poorly imo.
 - [x] [The Steiner Tree Problem: Novel QUBO Formulation and Quantum Annealing Implementation](https://arxiv.org/pdf/2603.04089)
 > It was nice to see a real "novel" problem formulation in QUBO but the constraints were confusing. There are tons of question marks on my head and I doubt the problem is with me. Furthermore, they just did a formulation and ran it on a QA simulator and that's it. No complexity or runtime analysis. In fact, the number of variables in the QUBO instance is O(N^3) where N is the number of nodes in the graph. So I really suspect this will result in a good time complexity.
+- [ ] [A Simulated Annealing Algorithm for the Directed Steiner Tree
+Problem](https://arxiv.org/pdf/2002.03055)
