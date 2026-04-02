@@ -12,7 +12,7 @@ Chaining for Asset Exchange](https://arxiv.org/pdf/1911.03036)
 > It was nice to see a real "novel" problem formulation in QUBO but the constraints were confusing. There are tons of question marks on my head and I doubt the problem is with me. Furthermore, they just did a formulation and ran it on a QA simulator and that's it. No complexity or runtime analysis. In fact, the number of variables in the QUBO instance is O(N^3) where N is the number of nodes in the graph. So I really suspect this will result in a good time complexity.
 - [ ] [A Simulated Annealing Algorithm for the Directed Steiner Tree
 Problem](https://arxiv.org/pdf/2002.03055)
-- [ ] [Steiner Traveling Salesman Problem with Quantum Annealing](https://dl.acm.org/doi/epdf/10.1145/3712255.3734313)
+- [x] [Steiner Traveling Salesman Problem with Quantum Annealing](https://dl.acm.org/doi/epdf/10.1145/3712255.3734313)
 > references of this paper might be useful. The formulation in this paper is OK but the preprocessing method is complete nonsense.
 - [ ] [Applications of Quantum Annealing to Music Theory](https://link.springer.com/chapter/10.1007/978-3-031-13909-3_15)
 - [ ] [Quadratic and higher-order unconstrained binary optimization of railway rescheduling for quantum computing](https://link.springer.com/article/10.1007/s11128-022-03670-y)
