@@ -17,5 +17,6 @@ Problem](https://arxiv.org/pdf/2002.03055)
 > references of this paper might be useful. The formulation in this paper is OK but the preprocessing method is complete nonsense.
 - [ ] [Applications of Quantum Annealing to Music Theory](https://link.springer.com/chapter/10.1007/978-3-031-13909-3_15)
 - [ ] [Quadratic and higher-order unconstrained binary optimization of railway rescheduling for quantum computing](https://link.springer.com/article/10.1007/s11128-022-03670-y)
-- [ ] [Unconstrained binary models of the travelling salesman problem variants for quantum optimization](https://link.springer.com/article/10.1007/s11128-021-03405-5)
+- [x] [Unconstrained binary models of the travelling salesman problem variants for quantum optimization](https://link.springer.com/article/10.1007/s11128-021-03405-5)
+> I like this paper so much, not specifically the formulation but the structure of the paper and methodology is so nice. So much inspiration.
 - [ ] [Compact Formulations of the Steiner Traveling Salesman Problem and Related Problems](https://arxiv.org/abs/1203.3854)
