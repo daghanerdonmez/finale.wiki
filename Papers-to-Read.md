@@ -20,3 +20,5 @@ Problem](https://arxiv.org/pdf/2002.03055)
 - [x] [Unconstrained binary models of the travelling salesman problem variants for quantum optimization](https://link.springer.com/article/10.1007/s11128-021-03405-5)
 > I like this paper so much, not specifically the formulation but the structure of the paper and methodology is so nice. So much inspiration.
 - [ ] [Compact Formulations of the Steiner Traveling Salesman Problem and Related Problems](https://arxiv.org/abs/1203.3854)
+- [ ] [Sampling-based Quantum Optimization Algorithm
+with Quantum Relaxation](https://arxiv.org/pdf/2504.12629)
