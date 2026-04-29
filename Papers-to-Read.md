@@ -22,3 +22,5 @@ Problem](https://arxiv.org/pdf/2002.03055)
 - [ ] [Compact Formulations of the Steiner Traveling Salesman Problem and Related Problems](https://arxiv.org/abs/1203.3854)
 - [ ] [Sampling-based Quantum Optimization Algorithm
 with Quantum Relaxation](https://arxiv.org/pdf/2504.12629)
+- [x] [Comparing Quantum Annealer and Metaheuristic Methods to Solve the Steiner Tree Problem](https://link.springer.com/chapter/10.1007/978-3-032-07998-5_7)
+> The formulation here suffers from the same problem that my initial formulation had: The formulation's global minima is the correct steiner tree solution but the formulation does not penalize all infeasible candidates. This is something we don't want.
